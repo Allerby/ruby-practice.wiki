@@ -1,5 +1,7 @@
 ## Things to Remember:
 
+(Learnt from developing user register)
+
 * Migrations allow us to modify our application’s data model.
 * Active Record comes with a large number of methods for creating and manipulating data models.
 * Active Record validations allow us to place constraints on the data in our models.
